@@ -1,0 +1,184 @@
+/* Reset básico */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+/* Estilo do body */
+body {
+  margin: 0;
+  padding: 0;
+  height: 100vh;
+  background: url('../static/Images/Natureza.jpg') no-repeat center center fixed;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-family: Arial, sans-serif;
+}
+
+/* Estilo da caixa que envolve os formulários */
+#form-container {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  width: 40%;
+  height: 100vh;
+  background-color: rgba(255, 255, 255); /* Caixa branca com leve transparência */
+  position: absolute;
+  top: 50%;
+  right: 0;
+  transform: translateY(-50%);
+  border-radius: 10px 0px 0px 10px;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.3);
+  transition: all 0.5s ease;
+  overflow: hidden;
+}
+
+/* Estilo para os dois formulários internos */
+#login-form,
+#cadastro-form {
+  width: 80%;
+  display: none; /* Ambos escondidos inicialmente */
+  flex-direction: column;
+  align-items: flex-start; /* Título e campos alinhados à esquerda */
+  gap: 10px;
+}
+
+/* Formulário ativo */
+#login-form.active,
+#cadastro-form.active {
+  display: flex;
+}
+
+/* Título do formulário */
+#form-container h2 {
+  align-self: flex-start; /* Alinha o título à esquerda */
+  margin-bottom: 20px;
+}
+
+/* Inputs */
+#form-container input {
+  width: 100%;
+  padding: 10px;
+  margin-bottom: 10px;
+  border: 1px solid #ccc;
+  border-radius: 5px;
+}
+select{
+  width: 100%;
+  padding: 10px;
+  margin-bottom: 10px;
+  border: 1px solid #ccc;
+  border-radius: 5px;
+}
+/* Botões */
+#form-container button {
+  width: 100%;
+  padding: 12px;
+  background-color: #007bff;
+  color: white;
+  font-weight: bold;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+  transition: background-color 0.3s ease;
+}
+
+#form-container button:hover {
+  background-color: #0056b3;
+}
+
+/* Links (Cadastre-se e Esqueceu a senha?) */
+.links {
+  display: flex;
+  justify-content: space-between;
+  width: 100%;
+  margin-top: 10px;
+}
+
+.links span {
+  color: #007bff;
+  cursor: pointer;
+  font-size: 14px;
+  transition: color 0.3s;
+}
+.links p {
+  font-size: 14px;
+}
+
+.links span:hover {
+  color: #0056b3;
+}
+
+.input-container {
+  display: flex;
+  align-items: center;
+}
+
+#ddi {
+  width: 120px; /* Ajuste o tamanho conforme necessário */
+  padding: 5px;
+}
+
+#telefone {
+  flex-grow: 1; /* Faz com que o campo de telefone ocupe o restante do espaço */
+  padding: 5px;
+  margin-left: 10px; /* Espaçamento entre o select e o input */
+}
+
+/* Container geral de input */
+.input-group {
+  display: flex;
+  flex-direction: column; /* Coloca label em cima do input */
+  width: 100%;
+  margin-bottom: 10px;
+}
+
+/* Container para os campos lado a lado */
+.input-row {
+  display: flex;
+  gap: 20px; /* Espaçamento entre os campos */
+  width: 100%;
+}
+
+/* Garantir que as labels fiquem acima dos campos */
+#form-container label {
+  display: block; /* Garante que a label ocupe a largura do contêiner */
+  margin-bottom: 5px; /* Espaçamento entre a label e o campo de input */
+  font-size: 14px;
+}
+
+
+/* Garantir que os campos de Nome, Sobrenome, Data e CEP fiquem lado a lado */
+#nome, #sobrenome, #data, #cep {
+  width: 48%; /* Cada campo ocupará 48% da largura */
+}
+
+/* Estilo para os inputs */
+#form-container input,
+#form-container select {
+  width: 100%; /* Garante que os campos ocupem toda a largura */
+  padding: 10px;
+  margin-bottom: 10px;
+  border: 1px solid #ccc;
+  border-radius: 5px;
+}
+
+/* Para o telefone */
+.input-container {
+  display: flex;
+  align-items: center;
+}
+
+#ddi {
+  width: 120px; /* Ajusta o tamanho do campo de DDI */
+  padding: 5px;
+}
+
+#telefone {
+  flex-grow: 1; /* Faz com que o campo de telefone ocupe o restante do espaço */
+  padding: 5px;
+  margin-left: 10px; /* Espaçamento entre o select e o input */
+}
+

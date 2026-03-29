@@ -1,0 +1,396 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&display=swap');
+:root {
+  --Background_color: #F7F4F1;
+  --hand_over_color: #B3CBBA;
+  --select_color: #1C7241;
+  --standard_font: 'Inter', sans-serif
+}
+
+html{
+  font-family: var(--standard_font);
+}
+body {
+  margin: 0;
+  padding: 0;
+}
+
+header {
+  position: fixed; /* Fixa o header no topo */
+  top: 0;
+  left: 0;
+  width: 100%; /* Garante que ocupe a largura total */
+  z-index: 50; /* Fica acima de outros elementos */
+
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 0 20px;
+  height: 70px;
+  background-color: var(--Background_color);
+  box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+
+  box-sizing: border-box;
+  overflow-x: hidden;
+}
+
+.logo {
+  position: relative;
+  z-index: 50;
+}
+
+
+
+.menu-icon {
+  position: relative;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  z-index: 50;
+}
+
+.header-left {
+  display: flex;
+  align-items: center;
+  gap: 15px;
+}
+
+.header-right {
+  display: flex;
+  align-items: center;
+  gap: 15px;
+}
+
+.Logo_header {
+  max-width: 110.66px;
+  max-height: 40px;
+  transition: margin-left 0.3s ease;
+}
+
+.header-icons {
+  position: relative;
+  z-index: 50;
+  display: flex;
+  align-items: center;
+  gap: 15px;
+}
+
+.help,
+.Notification,
+.Profile {
+  width: 30px;
+  height: 30px;
+  object-fit: cover;
+  display: block;
+}
+
+.help:hover,
+.Notification:hover,
+.Profile:hover {
+  cursor: pointer;
+}
+
+.Profile {
+  border-radius: 50%;
+}
+
+/* Sidebar */
+.sidebar {
+  position: fixed;
+  top: 0;
+  left: 0;
+  transform: translateX(-100%);
+  width: 300px;
+  height: 100%;
+  background-color: var(--Background_color);
+  color: black;
+  transition: transform 0.3s ease;
+  padding-top: 60px;
+  z-index: 40;
+}
+
+.sidebar.translate-x-0 {
+  transform: translateX(0);
+}
+
+.sidebar.-translate-x-full {
+  transform: translateX(-100%);
+}
+
+.sidebar ul {
+  list-style: none;
+  width: 100%;
+  padding: 0 10px; /* dá espaço nas laterais */
+  box-sizing: border-box;
+  margin: 0 auto;
+}
+
+.sidebar ul li a {
+  color: black;
+  text-decoration: none;
+  display: block;
+  transition: background 0.2s;
+  padding: 15px 10px; /* 15px vertical, 10px horizontal */
+  border-radius: 8px;
+}
+
+.sidebar ul li a:hover {
+  background-color: var(--hand_over_color);
+  font-weight: bold;
+}
+
+.topicos{
+  margin-left: 3%;
+  font-weight: bold;
+}
+
+aside hr{
+  width: 90%;
+  height: 2px; /* Define a altura */
+  background-color: rgba(0, 0, 0, 0.116);
+  border: none;
+}
+
+/* Sidebar direito */
+.sidebar_direito {
+  position: fixed;
+  top: 0;
+  right: 0;
+  transform: translateX(100%);
+  width: 300px;
+  height: 100%;
+  background-color: var(--Background_color);
+  color: black;
+  transition: transform 0.3s ease;
+  padding-top: 60px;
+  z-index: 40;
+}
+
+.sidebar_direito.translate-x-0 {
+  transform: translateX(0);
+}
+
+.sidebar_direito.-translate-x-full {
+  transform: translateX(-100%);
+}
+
+.sidebar_direito ul {
+  list-style: none;
+  width: 100%;
+  padding: 0 10px; /* dá espaço nas laterais */
+  box-sizing: border-box;
+  margin: 0 auto;
+}
+
+.sidebar_direito ul li a {
+  color: black;
+  text-decoration: none;
+  display: block;
+  transition: background 0.2s;
+  padding: 15px 10px; /* 15px vertical, 10px horizontal */
+  border-radius: 8px;
+}
+
+.sidebar_direito ul li a:hover {
+  background-color: var(--hand_over_color);
+  font-weight: bold;
+}
+
+
+main h1{
+  padding: 0.5%;
+  margin-left: 1%;
+  margin-bottom: 1%;
+}
+
+main hr{
+  width: 97%;
+  height: 2px; /* Define a altura */
+  background-color: rgba(0, 0, 0, 0.116);
+  border: none;
+  margin-bottom: 1%;
+  margin-top: 1%;
+}
+
+.Adicionar {
+  width: 95%;
+  border: solid rgba(0, 0, 0, 0.116) 2px;
+  border-radius: 10px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin: 100px auto 0 auto;
+  padding: 10px 15px;
+  box-sizing: border-box; /* <-- Adicionado */
+  overflow-x: hidden; /* <-- Adicional para segurança */
+}
+
+.Adicionar p {
+  margin: 0; /* remove margens padrão */
+}
+
+.Adicionar p:first-child {
+  margin-left: 0.1%; /* só o "Adicionar" recebe */
+}
+
+.plus {
+  font-weight: bold;
+  color:rgba(0, 0, 0, 0.212);
+  font-size: 22px; /* ajusta visualmente */
+}
+.Adicionar:hover {
+  cursor: pointer;
+}
+
+.centralizar-frame {
+  display: flex;
+  justify-content: center; /* centraliza horizontalmente */
+
+  height: 100vh;           /* ocupa 100% da altura da tela */
+  width: 100vw;            /* ocupa 100% da largura da tela */
+}
+
+.overlay {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background: rgba(0, 0, 0, 0.6); /* Fundo escuro */
+  display: flex;
+  align-items: flex-end; /* Modal começa de baixo */
+  justify-content: center;
+  z-index: 1000;
+}
+
+.modal {
+  background: white;
+  width: 100%;        /* Largura total */
+  height: 70%;        /* 70% da altura */
+  border-top-left-radius: 20px;
+  border-top-right-radius: 20px;
+  padding: 30px;
+  box-shadow: 0 -5px 15px rgba(0,0,0,0.3);
+  transform: translateY(100%); /* Começa fora da tela */
+  animation: slideUp 0.4s forwards; /* Animação quando aparecer */
+}
+
+@keyframes slideUp {
+  to {
+    transform: translateY(0);
+  }
+}
+
+form button {
+  width: 100%;
+  padding: 12px;
+  background-color: #007bff;
+  color: white;
+  font-weight: bold;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+  transition: background-color 0.3s ease;
+}
+
+form button:hover {
+  background-color: #0056b3;
+}
+
+form input {
+  width: 100%;
+  padding: 10px 0px 10px 0px;
+  margin-bottom: 1%;
+  border: 1px solid #ccc;
+  border-radius: 5px;
+  margin-top: 0.3%;
+}
+
+
+.select-container {
+  margin-bottom: 1%;  /* Aqui você aplica o espaçamento */
+  margin-top: 0.3%;
+}
+
+
+
+/* Estilo para o container dos dados */
+.data-container {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 20px;
+  justify-content: space-around;
+}
+
+/* Estilo para cada box de dados */
+.data-box {
+  background-color: #f9f9f9;
+  border: 1px solid #ddd;
+  width: 90%;
+  border-radius: 10px;
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+  transition: transform 0.3s, box-shadow 0.3s;
+  display: flex;
+  flex-direction: column;
+}
+
+.data-box:hover {
+  transform: translateY(0.5%);
+  box-shadow: 0 8px 16px rgba(0, 0, 0, 0.2);
+}
+
+/* Estilo do header da categoria */
+.category-header {
+  display: flex;
+  justify-content: space-between; /* Garante que o título e a pontuação fiquem nas extremidades */
+  align-items: center;            /* Alinha verticalmente */
+  background-color: #4CAF50;      /* Cor verde para o header da categoria */
+  color: white;                   /* Cor branca para o texto */
+  border-radius: 5px;
+  margin-top: 0;                  /* Removendo a margem superior */
+          /* Espaçamento abaixo do header */
+  width: 100%;                    /* Garante que o fundo vai até a borda do card */
+  box-sizing: border-box;         /* Para garantir que o padding e a largura se ajustem corretamente */
+  font-size: 16px;                /* Ajustei o tamanho da fonte para ficar mais proporcional */
+  padding: 0% 1% 0% 1%;
+  line-height: 0.8;
+}
+
+/* Estilo do score ao lado do título */
+.score-container {
+  font-size: 20px;                /* Tamanho maior para a pontuação */
+  font-weight: bold;
+  color: white;                   /* Cor branca para a pontuação */
+}
+
+/* Estilo dos parágrafos dentro da box */
+.content_card p {
+  font-size: 15px;
+  color: #555;
+  text-indent: 1%;
+}
+
+
+.data-box strong {
+  font-weight: bold;
+}
+
+main .image-gallery {
+  display: flex;
+  gap: 20px;
+  justify-content: center;
+  margin-top: 20px;
+}
+
+main .image-gallery img {
+  width: 300px;
+  height: 200px;
+  object-fit: cover;
+  border-radius: 10px;
+  transition: transform 0.3s ease;
+}
+
+main .image-gallery img:hover {
+  transform: scale(1.05);
+}
+
